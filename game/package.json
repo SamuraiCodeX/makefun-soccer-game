@@ -1,0 +1,1 @@
+{"description":"SUPER SOCCER BLITZ — a 5-a-side arcade soccer game that runs offline in a desktop browser. No libraries, no network requests.","license":"MIT","name":"super-soccer-blitz","private":true,"scripts":{"serve":"node serve.mjs","test":"node --test"},"type":"module","version":"1.0.0"}
